@@ -1,0 +1,125 @@
+/* App-level utility styles */
+
+/* Hide scrollbar utility */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Score ring styles */
+.score-ring {
+  transform: rotate(-90deg);
+}
+
+/* Card hover with premium dark lift effect */
+.card-hover {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card-hover:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4), 0 0 20px rgba(99, 102, 241, 0.05);
+}
+
+/* Page transitions */
+.page-enter {
+  animation: fade-in 0.3s ease-out, slide-up 0.3s ease-out;
+}
+
+/* Ripple button effect */
+.btn-ripple {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-ripple::after {
+  content: '';
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  transform: scale(0);
+  animation: none;
+  pointer-events: none;
+}
+
+.btn-ripple:active::after {
+  animation: ripple 0.6s ease-out;
+}
+
+/* Gradient primary button */
+.btn-gradient {
+  background: linear-gradient(135deg, #6366F1, #3B82F6);
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-gradient:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 24px rgba(99, 102, 241, 0.3), 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.btn-gradient:active {
+  transform: scale(0.98);
+}
+
+/* Typing cursor effect */
+.typing-cursor {
+  border-right: 2px solid rgba(99, 102, 241, 0.8);
+  animation: typing-cursor 1s step-end infinite;
+  padding-right: 2px;
+}
+
+/* Perspective for 3D mockup */
+.perspective-container {
+  perspective: 1200px;
+}
+
+.perspective-card {
+  transform: rotateY(-2deg) rotateX(2deg);
+  transform-style: preserve-3d;
+}
+
+/* Indigo glow radial */
+.radial-glow-indigo {
+  background: radial-gradient(ellipse at center, rgba(99, 102, 241, 0.15) 0%, transparent 70%);
+}
+
+/* Custom scrollbar for content areas */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* Active sidebar indicator */
+.sidebar-active-indicator {
+  position: relative;
+}
+
+.sidebar-active-indicator::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 3px;
+  height: 60%;
+  border-radius: 0 4px 4px 0;
+  background: linear-gradient(180deg, #6366F1, #3B82F6);
+}

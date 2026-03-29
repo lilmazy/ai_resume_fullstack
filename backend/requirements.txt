@@ -1,0 +1,15 @@
+fastapi[standard]
+sqlalchemy
+pwdlib[argon2]
+pyjwt
+openai
+sentence-transformers
+rq==1.15.1
+rq-win
+redis
+google-genai
+tenacity
+pypdf
+python-docx
+psycopg2-binary
+pgvector
